@@ -1,0 +1,42 @@
+.users-page {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 24px 16px;
+  }
+  .users-page__title {
+    font-size: 28px;
+    color: #222;
+    margin-bottom: 20px;
+  }
+  
+  .users-page__search {
+    display: block;
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 15px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    outline: none;
+  }
+  .users-page__loading {
+    color: #555;
+    font-size: 16px;
+  }
+  
+  .users-page__error {
+    color: #e53e3e;
+    font-size: 16px;
+  }
+  .users-page__empty {
+    color: #555;
+    font-size: 16px;
+  }
+  
+  .users-page__list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
